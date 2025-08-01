@@ -1,0 +1,138 @@
+body {
+    display: flex;
+    justify-content: center;
+    background-color: #0e0e0e;
+    align-items: center;
+}
+
+.main {
+    display: flex;
+    width: 1800px;
+    height: 950px;
+    justify-content: center;
+    flex-wrap: wrap;
+    background-color: #222222;
+}
+
+.for-img {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 600px;
+    height: 950px;
+}
+
+.for-img img {
+    width: 600px;
+    height: 950px;
+}
+
+.for-img h2 {
+    font-family: 'League Gothic', sans-serif;
+    font-size: 22px;
+    text-transform: uppercase;
+    position: absolute;
+    color: #eff3f3;
+}
+
+.for-about {
+    width: 600px;
+    height: 750px;
+    background-color: #fefefe;
+}
+.buttos img {
+    margin-top: -2px;
+    margin-left: 5px;
+    position: relative;
+    width: 30px;
+    height: 30px;
+    z-index: 1
+}
+.buttos {
+    gap: 10px;
+    margin-top: 150px;
+    margin-left: -185px;
+    position: absolute;
+    width: 150px;
+    height: 50px;
+    border: none;
+    display: flex;
+    align-items: center;
+    background-color: #1e90ff;
+    z-index: 2;
+}
+.buttos span {
+    color: white;
+    font-size: 12px;
+    font-family: 'Anton', sans-serif;
+    letter-spacing: 1px;
+}
+
+.body1 .box {
+    width: 150px;
+    height: 100px;
+    border-radius: 10px;
+    background-image: url(4acc7e5ed36e4ad0c9d5de185183ee5a-250x250.webp);
+    
+}
+
+.body1 {
+    flex-direction: column;
+    margin-left: 50px;
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
+}
+.titled {
+    font-family: 'League Gothic', sans-serif;
+    letter-spacing: 1px;
+    margin-top: 50px;
+    margin-left: 50px;
+}
+.titled hr {
+    margin-right: 500px;
+}
+
+.about1 {
+    position: absolute;
+    margin-left: 180px;
+    display: flex;
+    flex-direction: column;
+}
+.about1 h3 {
+        font-family: 'League Gothic', sans-serif;
+}
+.about1 .pp2 {
+    margin-top: -20px;
+    display: flex;
+    gap: 35px;
+    margin-left: 20px;
+    color: #b9acac;
+}
+
+.buttosn {
+    width: 510px;
+    height: 40px;
+    margin-left: 50px;
+    margin-top: 40px;
+    border-radius: 5px;
+    border: none;
+    color: white;
+    background-color: #1e90ff;
+}
+
+.clock {
+    margin-right: -25px;
+    margin-top: 18px;
+}
+
+.eye {
+    position: absolute;
+    margin-left: 120px;
+    margin-top: 18px;
+}
+.eye1 {
+    position: absolute;
+    margin-left: 105px;
+    margin-top: 18px;
+}
